@@ -28,16 +28,6 @@
 
 <p align="center"><sub><b>0:02</b> ENR · <b>0:26</b> APR · <b>0:47</b> STG · <b>1:12</b> STT · <b>1:35</b> CMO · <b>2:19</b> DFR · <b>2:47</b> CTC · <b>3:30</b> Unanswerable</sub></p>
 
-## ✨ Overview
-
-<p align="center">
-  <img src="assets/fig1_teaser.png" alt="Streaming video QA, offline video deep research, and streaming deep research" width="62%">
-</p>
-
-<p align="center"><sub><b>Streaming deep research.</b> (a) Streaming video QA answers from what is on screen. (b) Offline video deep research searches after the whole video has been seen. (c) In a stream, the moment of asking decides what evidence exists and when to research, and lookups on different targets can overlap.</sub></p>
-
-**StreamDR** is, to our knowledge, the first benchmark designed for streaming deep research: every answer needs both the video stream and external knowledge. It spans **522 videos** and **1,029 trigger points**, with seven sub-tasks in four scenarios defined by the timing between the evidence and the request. We also propose **StreamDR-Live**, an architecture that keeps watching the stream while it conducts research.
-
 ## 🧩 Benchmark
 
 <p align="center">
@@ -103,10 +93,6 @@
 The StreamDR dataset is **not publicly downloadable**. Anyone interested in accessing it should **contact the authors by private email**.
 
 Contact: [duowen_chen@hotmail.com](mailto:duowen_chen@hotmail.com).
-
-## 🙏 Acknowledgments
-
-Part of our videos is adapted from [VideoDR](https://arxiv.org/abs/2601.06943) and [OVO-Bench](https://arxiv.org/abs/2501.05510). Our metric builds on [StreamArena](https://arxiv.org/abs/2608.05703), and StreamDR-Live's memory follows [JoyAI-VL-Interaction](https://github.com/jd-opensource/JoyAI-VL-Interaction).
 
 ## 📝 Citation
 
