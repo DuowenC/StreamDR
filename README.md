@@ -24,8 +24,6 @@
 
 https://github.com/user-attachments/assets/55559263-6e61-4d96-a917-22a520ab67f9
 
-<p align="center"><sub>StreamDR-Live with the Qwen3.8-Omni-Flash backbone on one example per sub-task: the observer keeps watching while the research agent works in the background. Selected segments; long waits are fast-forwarded.</sub></p>
-
 <p align="center"><sub><b>0:02</b> ENR · <b>0:26</b> APR · <b>0:47</b> STG · <b>1:12</b> STT · <b>1:35</b> CMO · <b>2:19</b> DFR · <b>2:47</b> CTC · <b>3:30</b> Unanswerable</sub></p>
 
 ## 🧩 Benchmark
@@ -59,8 +57,6 @@ https://github.com/user-attachments/assets/55559263-6e61-4d96-a917-22a520ab67f9
 <p align="center">
   <img src="assets/fig3_streamdr_live.png" alt="Overview of StreamDR-Live" width="100%">
 </p>
-
-<p align="center"><sub>Every second, the <b>observer</b> sees the newest frame with its memory and stays silent, responds, or hands a task to the <b>research agent</b>, which investigates in the background with recent frames, key frames, and search tools. Research on one target can overlap the next.</sub></p>
 
 ## 📊 Results
 
