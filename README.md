@@ -22,7 +22,7 @@
 
 ## 🎬 Demo
 
-[▶ Watch the StreamDR-Live demo](assets/StreamDR-Live_demo_github.mp4)
+https://github.com/user-attachments/assets/55559263-6e61-4d96-a917-22a520ab67f9
 
 <p align="center"><sub>StreamDR-Live with the Qwen3.8-Omni-Flash backbone on one example per sub-task: the observer keeps watching while the research agent works in the background. Selected segments; long waits are fast-forwarded.</sub></p>
 
