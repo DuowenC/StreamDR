@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/55559263-6e61-4d96-a917-22a520ab67f9
 
 ## 📦 Dataset Access
 
-The StreamDR dataset is **not publicly downloadable**. Anyone interested in accessing it should **contact the authors by private email**.
+The StreamDR annotations are publicly available now. For the videos, please **contact me via email** for access if you are interested in our benchmark.
 
 Contact: [duowen_chen@hotmail.com](mailto:duowen_chen@hotmail.com).
 
